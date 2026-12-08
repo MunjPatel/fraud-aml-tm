@@ -1,0 +1,38 @@
+{
+  "n_accounts": 5000,
+  "n_transactions": 186404,
+  "bad_actor_rate": 0.07,
+  "if_auc_roc": 0.9985142857142857,
+  "lgbm_auc_roc": 1.0,
+  "lgbm_avg_precision": 0.9999999999999999,
+  "rules_recall": 1.0,
+  "if_recall": 0.7114285714285714,
+  "lgbm_recall": 0.7142857142857143,
+  "rules_fpr": 0.023440860215053764,
+  "if_fpr": 0.00021505376344086021,
+  "lgbm_fpr": 0.0,
+  "rules_prec_at_budget": 0.76,
+  "if_prec_at_budget": 0.996,
+  "lgbm_prec_at_budget": 1.0,
+  "rules_alerts_per_tp": 1.3114285714285714,
+  "if_alerts_per_tp": 1.0040160642570282,
+  "lgbm_alerts_per_tp": 1.0,
+  "typology_coverage_rules": {
+    "structuring": 1.0,
+    "rapid_movement": 1.0,
+    "fan_in": 1.0,
+    "fan_out": 1.0
+  },
+  "typology_coverage_if": {
+    "structuring": 0.432,
+    "rapid_movement": 0.96,
+    "fan_in": 0.7066666666666667,
+    "fan_out": 0.9333333333333333
+  },
+  "typology_coverage_lgbm": {
+    "structuring": 0.576,
+    "rapid_movement": 1.0,
+    "fan_in": 0.48,
+    "fan_out": 0.8933333333333333
+  }
+}
